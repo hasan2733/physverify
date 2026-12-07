@@ -99,6 +99,90 @@ Output:
 
 If the code has no source-term hook, see [A code with no source-term hook](#a-code-with-no-source-term-hook). Check the heat budget too (insulated walls must not leak): [Conserved quantities and budgets](checks/conservation.md).
 
+## Thermodynamic consistency of an equation of state
+
+Pressure, entropy and enthalpy can each look plausible while disagreeing with
+the derivatives they must satisfy. This example uses the molar ideal-gas law
+and constant heat capacity for a monatomic gas. See the
+[UC Irvine thermodynamics formula sheet](https://webapps.ps.uci.edu/~cyu/p214A/MidtermFormulaSheet.pdf#page=2)
+for the Helmholtz differential and Maxwell relations, and
+[OpenStax on ideal-gas heat capacity](https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy)
+for the caloric model. Integrating that model gives the Helmholtz expression
+below, up to the chosen reference constants.
+
+Keep functions independent in your own test: use your model's free energy as
+the finite-difference reference for pressure and entropy, not a free energy
+reconstructed from the implementations being checked. Here volume is in
+litres per mole, pressure in kPa, and molar energy in J/mol
+(`1 kPa L = 1 J`). Temperature and volume ratios inside logarithms are
+dimensionless.
+
+```python
+from math import log
+
+from physverify.identities import check_derivative, fd_derivative
+
+R = 8.314
+CV = 1.5 * R
+CP = CV + R
+T0, V0 = 300.0, 25.0
+temperatures = [280.0, 330.0, 400.0]
+volumes = [12.0, 25.0, 40.0]
+pressures = [80.0, 120.0]
+
+
+def helmholtz(t, v):
+    return CV * t * (1 - log(t / T0)) - R * t * log(v / V0)
+
+
+def pressure(t, v):
+    return R * t / v
+
+
+def entropy(t, v):
+    return CV * log(t / T0) + R * log(v / V0)
+
+
+def enthalpy(t, p):
+    volume = R * t / p
+    return CV * t + p * volume
+
+
+def require_pass(result):
+    assert result.status == "PASS", result.message
+
+
+# Check both signs in dA = -S dT - p dV, holding the other variable fixed.
+require_pass(check_derivative(lambda v: helmholtz(T0, v),
+                              lambda v: -pressure(T0, v), volumes))
+require_pass(check_derivative(lambda t: helmholtz(t, V0),
+                              lambda t: -entropy(t, V0), temperatures))
+
+# Maxwell relation: compare the two independently differenced sides.
+require_pass(check_derivative(
+    lambda v: entropy(T0, v),
+    lambda v: fd_derivative(lambda t: pressure(t, v), T0),
+    volumes,
+))
+
+# c_p is the temperature derivative of enthalpy at fixed pressure.
+for p in pressures:
+    require_pass(check_derivative(lambda t: enthalpy(t, p),
+                                  lambda t: CP, temperatures))
+
+# Deliberately reverse pressure's sign; this check must fail.
+bad = check_derivative(lambda v: helmholtz(T0, v),
+                       lambda v: pressure(T0, v), volumes)
+assert bad.status == "FAIL", bad.message
+```
+
+For a real-fluid model, start well inside a single phase and away from
+coexistence curves and the critical point. Ensure that both sides of each
+finite-difference stencil stay on the same smooth branch. Repeat at several
+temperatures, volumes and pressures appropriate to the model. Near a
+non-smooth point, step-size sensitivity can mean the check is inconclusive,
+not that the analytic derivative is wrong.
+
 ## An inference code (fits, posteriors, error bars)
 
 An interval with a stated level should contain the truth that often. Simulate data from a known truth many times, ask the code for its interval each time, and count. Draw the truth from the prior the analysis assumes; for a frequentist interval a fixed truth works too. The second fit below assumes unit noise when the noise is 0.3, so its intervals are far too wide; the coverage is 100% instead of 68%.
