@@ -1,11 +1,11 @@
 {
  "provenance": {
-  "physverify": "0.10.0",
-  "git_commit": "c9b4b967e74dedefba8606f91560a7c4bfa18bc9",
-  "python": "3.12.16",
+  "physverify": "0.11.0",
+  "git_commit": "6855ecfda35c4b7dc227e97011ab16501c3b590b",
+  "python": "3.14.5",
   "numpy": "2.5.5",
-  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
-  "date": "2026-12-06T03:17:56+00:00"
+  "platform": "Windows-10-10.0.19045-SP0",
+  "date": "2026-12-08T12:26:47+00:00"
  },
  "records": [
   {
@@ -16,7 +16,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.3048
+   "seconds": 0.3753
   },
   {
    "problem": "projectile",
@@ -26,7 +26,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.165
+   "seconds": 0.1518
   },
   {
    "problem": "projectile",
@@ -36,7 +36,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2555
+   "seconds": 0.2631
   },
   {
    "problem": "projectile",
@@ -46,7 +46,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.017
+   "seconds": 0.0199
   },
   {
    "problem": "projectile",
@@ -56,7 +56,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0313
+   "seconds": 0.0335
   },
   {
    "problem": "projectile",
@@ -66,7 +66,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2483
+   "seconds": 0.224
   },
   {
    "problem": "projectile",
@@ -76,7 +76,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5348
+   "seconds": 0.4461
   },
   {
    "problem": "projectile",
@@ -86,7 +86,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0233
+   "seconds": 0.0141
   },
   {
    "problem": "projectile",
@@ -96,7 +96,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0334
+   "seconds": 0.0238
   },
   {
    "problem": "projectile",
@@ -106,7 +106,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2225
+   "seconds": 0.1611
   },
   {
    "problem": "projectile",
@@ -116,7 +116,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": false,
-   "seconds": 0.1638
+   "seconds": 0.104
   },
   {
    "problem": "projectile",
@@ -126,7 +126,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2905
+   "seconds": 0.1328
   },
   {
    "problem": "projectile",
@@ -136,7 +136,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0315
+   "seconds": 0.0223
   },
   {
    "problem": "projectile",
@@ -146,7 +146,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.252
+   "seconds": 0.1489
   },
   {
    "problem": "projectile",
@@ -156,7 +156,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5606
+   "seconds": 0.2974
   },
   {
    "problem": "projectile",
@@ -166,7 +166,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.038
+   "seconds": 0.0223
   },
   {
    "problem": "projectile",
@@ -176,7 +176,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2614
+   "seconds": 0.1503
   },
   {
    "problem": "projectile",
@@ -186,7 +186,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.175
+   "seconds": 0.1365
   },
   {
    "problem": "projectile",
@@ -196,7 +196,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2877
+   "seconds": 0.1882
   },
   {
    "problem": "projectile",
@@ -206,7 +206,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0487
+   "seconds": 0.0383
   },
   {
    "problem": "projectile",
@@ -216,7 +216,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2858
+   "seconds": 0.1701
   },
   {
    "problem": "projectile",
@@ -226,7 +226,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.6157
+   "seconds": 0.3265
   },
   {
    "problem": "projectile",
@@ -236,7 +236,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0519
+   "seconds": 0.023
   },
   {
    "problem": "projectile",
@@ -246,7 +246,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.023
+   "seconds": 0.007
   },
   {
    "problem": "projectile",
@@ -256,7 +256,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.275
+   "seconds": 0.1191
   },
   {
    "problem": "projectile",
@@ -266,7 +266,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1488
+   "seconds": 0.0568
   },
   {
    "problem": "projectile",
@@ -276,7 +276,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2583
+   "seconds": 0.1103
   },
   {
    "problem": "projectile",
@@ -286,7 +286,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.72 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0163
+   "seconds": 0.008
   },
   {
    "problem": "projectile",
@@ -296,7 +296,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 19.6 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0307
+   "seconds": 0.02
   },
   {
    "problem": "projectile",
@@ -306,7 +306,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2693
+   "seconds": 0.1235
   },
   {
    "problem": "projectile",
@@ -316,7 +316,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4767
+   "seconds": 0.2411
   },
   {
    "problem": "projectile",
@@ -326,7 +326,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.72 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0151
+   "seconds": 0.0058
   },
   {
    "problem": "projectile",
@@ -336,7 +336,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 19.6 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0296
+   "seconds": 0.0133
   },
   {
    "problem": "projectile",
@@ -346,7 +346,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.4 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2644
+   "seconds": 0.0917
   },
   {
    "problem": "projectile",
@@ -356,7 +356,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.4 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1547
+   "seconds": 0.0546
   },
   {
    "problem": "projectile",
@@ -366,7 +366,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.4 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2867
+   "seconds": 0.0877
   },
   {
    "problem": "projectile",
@@ -376,7 +376,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 19.4 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.048
+   "seconds": 0.0163
   },
   {
    "problem": "projectile",
@@ -386,7 +386,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.4 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2465
+   "seconds": 0.0865
   },
   {
    "problem": "projectile",
@@ -396,7 +396,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 19.4 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5498
+   "seconds": 0.2229
   },
   {
    "problem": "projectile",
@@ -406,7 +406,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 19.4 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0386
+   "seconds": 0.0127
   },
   {
    "problem": "projectile",
@@ -416,7 +416,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 16.5 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2733
+   "seconds": 0.0848
   },
   {
    "problem": "projectile",
@@ -426,7 +426,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 15.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1613
+   "seconds": 0.0728
   },
   {
    "problem": "projectile",
@@ -436,7 +436,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 16.5 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.269
+   "seconds": 0.1017
   },
   {
    "problem": "projectile",
@@ -446,7 +446,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 16.5 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.045
+   "seconds": 0.0172
   },
   {
    "problem": "projectile",
@@ -456,7 +456,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 16.5 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2166
+   "seconds": 0.0903
   },
   {
    "problem": "projectile",
@@ -466,7 +466,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 15.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5809
+   "seconds": 0.3094
   },
   {
    "problem": "projectile",
@@ -476,7 +476,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 16.6 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0482
+   "seconds": 0.0166
   },
   {
    "problem": "projectile",
@@ -486,7 +486,7 @@
    "status": "ERROR",
    "message": "RuntimeError: projectile never landed within 100 s",
    "predicted_to_flag": true,
-   "seconds": 0.0213
+   "seconds": 0.0046
   },
   {
    "problem": "projectile",
@@ -496,7 +496,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2346
+   "seconds": 0.1117
   },
   {
    "problem": "projectile",
@@ -506,7 +506,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": true,
-   "seconds": 0.1432
+   "seconds": 0.0559
   },
   {
    "problem": "projectile",
@@ -516,7 +516,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2697
+   "seconds": 0.1175
   },
   {
    "problem": "projectile",
@@ -526,7 +526,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0285
+   "seconds": 0.0127
   },
   {
    "problem": "projectile",
@@ -536,7 +536,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.036
+   "seconds": 0.013
   },
   {
    "problem": "projectile",
@@ -546,7 +546,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2102
+   "seconds": 0.1103
   },
   {
    "problem": "projectile",
@@ -556,7 +556,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.478
+   "seconds": 0.2221
   },
   {
    "problem": "projectile",
@@ -566,7 +566,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0154
+   "seconds": 0.006
   },
   {
    "problem": "projectile",
@@ -576,7 +576,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0334
+   "seconds": 0.013
   },
   {
    "problem": "projectile",
@@ -586,7 +586,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0389 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3359
+   "seconds": 0.0832
   },
   {
    "problem": "projectile",
@@ -596,7 +596,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.12 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1513
+   "seconds": 0.0527
   },
   {
    "problem": "projectile",
@@ -606,7 +606,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0404 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2679
+   "seconds": 0.0831
   },
   {
    "problem": "projectile",
@@ -616,7 +616,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0182 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0318
+   "seconds": 0.0135
   },
   {
    "problem": "projectile",
@@ -626,7 +626,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0412 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2295
+   "seconds": 0.0849
   },
   {
    "problem": "projectile",
@@ -636,7 +636,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.12 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5395
+   "seconds": 0.199
   },
   {
    "problem": "projectile",
@@ -646,7 +646,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0184 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0307
+   "seconds": 0.0133
   },
   {
    "problem": "projectile",
@@ -656,7 +656,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2477
+   "seconds": 0.087
   },
   {
    "problem": "projectile",
@@ -666,7 +666,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.1737
+   "seconds": 0.0606
   },
   {
    "problem": "projectile",
@@ -676,7 +676,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2685
+   "seconds": 0.093
   },
   {
    "problem": "projectile",
@@ -686,7 +686,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0417
+   "seconds": 0.0154
   },
   {
    "problem": "projectile",
@@ -696,7 +696,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.3282
+   "seconds": 0.085
   },
   {
    "problem": "projectile",
@@ -706,7 +706,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.7259
+   "seconds": 0.2138
   },
   {
    "problem": "projectile",
@@ -716,7 +716,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0494
+   "seconds": 0.0157
   },
   {
    "problem": "projectile",
@@ -726,7 +726,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.0234
+   "seconds": 0.0053
   },
   {
    "problem": "projectile",
@@ -736,7 +736,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2625
+   "seconds": 0.0797
   },
   {
    "problem": "projectile",
@@ -746,7 +746,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": true,
-   "seconds": 0.1381
+   "seconds": 0.0471
   },
   {
    "problem": "projectile",
@@ -756,7 +756,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.292
+   "seconds": 0.0894
   },
   {
    "problem": "projectile",
@@ -766,7 +766,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0246
+   "seconds": 0.008
   },
   {
    "problem": "projectile",
@@ -776,7 +776,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0269
+   "seconds": 0.0134
   },
   {
    "problem": "projectile",
@@ -786,7 +786,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.238
+   "seconds": 0.0826
   },
   {
    "problem": "projectile",
@@ -796,7 +796,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.509
+   "seconds": 0.1742
   },
   {
    "problem": "projectile",
@@ -806,7 +806,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0165
+   "seconds": 0.006
   },
   {
    "problem": "projectile",
@@ -816,7 +816,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0419
+   "seconds": 0.0125
   },
   {
    "problem": "projectile",
@@ -826,7 +826,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2492
+   "seconds": 0.0884
   },
   {
    "problem": "projectile",
@@ -836,7 +836,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": true,
-   "seconds": 0.168
+   "seconds": 0.0543
   },
   {
    "problem": "projectile",
@@ -846,7 +846,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2887
+   "seconds": 0.0877
   },
   {
    "problem": "projectile",
@@ -856,7 +856,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0581
+   "seconds": 0.0141
   },
   {
    "problem": "projectile",
@@ -866,7 +866,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.262
+   "seconds": 0.0808
   },
   {
    "problem": "projectile",
@@ -876,7 +876,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.5584
+   "seconds": 0.1941
   },
   {
    "problem": "projectile",
@@ -886,7 +886,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0343
+   "seconds": 0.0149
   },
   {
    "problem": "projectile",
@@ -896,7 +896,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.339 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.236
+   "seconds": 0.0861
   },
   {
    "problem": "projectile",
@@ -906,7 +906,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.41 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1785
+   "seconds": 0.0623
   },
   {
    "problem": "projectile",
@@ -916,7 +916,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.347 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2582
+   "seconds": 0.0942
   },
   {
    "problem": "projectile",
@@ -926,7 +926,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0581 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0577
+   "seconds": 0.0154
   },
   {
    "problem": "projectile",
@@ -936,7 +936,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.338 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2704
+   "seconds": 0.085
   },
   {
    "problem": "projectile",
@@ -946,7 +946,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.41 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6247
+   "seconds": 0.2191
   },
   {
    "problem": "projectile",
@@ -956,7 +956,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0591 and shrinks at about order 0.01",
    "predicted_to_flag": true,
-   "seconds": 0.04
+   "seconds": 0.0141
   },
   {
    "problem": "projectile",
@@ -966,7 +966,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.0104
+   "seconds": 0.0055
   },
   {
    "problem": "projectile",
@@ -976,7 +976,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2966
+   "seconds": 0.0851
   },
   {
    "problem": "projectile",
@@ -986,7 +986,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": true,
-   "seconds": 0.1408
+   "seconds": 0.0484
   },
   {
    "problem": "projectile",
@@ -996,7 +996,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2885
+   "seconds": 0.0828
   },
   {
    "problem": "projectile",
@@ -1006,7 +1006,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0323
+   "seconds": 0.007
   },
   {
    "problem": "projectile",
@@ -1016,7 +1016,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0514
+   "seconds": 0.0124
   },
   {
    "problem": "projectile",
@@ -1026,7 +1026,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2592
+   "seconds": 0.0805
   },
   {
    "problem": "projectile",
@@ -1036,7 +1036,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.5124
+   "seconds": 0.1734
   },
   {
    "problem": "projectile",
@@ -1046,7 +1046,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0163
+   "seconds": 0.0061
   },
   {
    "problem": "projectile",
@@ -1056,7 +1056,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0253
+   "seconds": 0.0118
   },
   {
    "problem": "projectile",
@@ -1066,7 +1066,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2689
+   "seconds": 0.0886
   },
   {
    "problem": "projectile",
@@ -1076,7 +1076,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": true,
-   "seconds": 0.155
+   "seconds": 0.0581
   },
   {
    "problem": "projectile",
@@ -1086,7 +1086,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2645
+   "seconds": 0.0863
   },
   {
    "problem": "projectile",
@@ -1096,7 +1096,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.042
+   "seconds": 0.0133
   },
   {
    "problem": "projectile",
@@ -1106,7 +1106,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2629
+   "seconds": 0.0812
   },
   {
    "problem": "projectile",
@@ -1116,7 +1116,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.7102
+   "seconds": 0.2226
   },
   {
    "problem": "projectile",
@@ -1126,7 +1126,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0544
+   "seconds": 0.0127
   },
   {
    "problem": "projectile",
@@ -1136,7 +1136,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.354 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2891
+   "seconds": 0.0855
   },
   {
    "problem": "projectile",
@@ -1146,7 +1146,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.343 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1595
+   "seconds": 0.0587
   },
   {
    "problem": "projectile",
@@ -1156,7 +1156,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.357 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.263
+   "seconds": 0.0907
   },
   {
    "problem": "projectile",
@@ -1166,7 +1166,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0344 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.045
+   "seconds": 0.0155
   },
   {
    "problem": "projectile",
@@ -1176,7 +1176,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.357 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2588
+   "seconds": 0.0842
   },
   {
    "problem": "projectile",
@@ -1186,7 +1186,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.343 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6178
+   "seconds": 0.2186
   },
   {
    "problem": "projectile",
@@ -1196,7 +1196,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0349 and shrinks at about order 0.01",
    "predicted_to_flag": true,
-   "seconds": 0.0358
+   "seconds": 0.0143
   },
   {
    "problem": "projectile",
@@ -1206,7 +1206,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.0145
+   "seconds": 0.0053
   },
   {
    "problem": "projectile",
@@ -1216,7 +1216,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2824
+   "seconds": 0.0832
   },
   {
    "problem": "projectile",
@@ -1226,7 +1226,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.155
+   "seconds": 0.0475
   },
   {
    "problem": "projectile",
@@ -1236,7 +1236,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2988
+   "seconds": 0.0891
   },
   {
    "problem": "projectile",
@@ -1246,7 +1246,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0328
+   "seconds": 0.0065
   },
   {
    "problem": "projectile",
@@ -1256,7 +1256,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0492
+   "seconds": 0.0121
   },
   {
    "problem": "projectile",
@@ -1266,7 +1266,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2463
+   "seconds": 0.0803
   },
   {
    "problem": "projectile",
@@ -1276,7 +1276,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.503
+   "seconds": 0.1718
   },
   {
    "problem": "projectile",
@@ -1286,7 +1286,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0234
+   "seconds": 0.0056
   },
   {
    "problem": "projectile",
@@ -1296,7 +1296,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0303
+   "seconds": 0.0113
   },
   {
    "problem": "projectile",
@@ -1306,7 +1306,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2678
+   "seconds": 0.0864
   },
   {
    "problem": "projectile",
@@ -1316,7 +1316,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": false,
-   "seconds": 0.1509
+   "seconds": 0.0544
   },
   {
    "problem": "projectile",
@@ -1326,7 +1326,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.2455
+   "seconds": 0.0847
   },
   {
    "problem": "projectile",
@@ -1336,7 +1336,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0333
+   "seconds": 0.0136
   },
   {
    "problem": "projectile",
@@ -1346,7 +1346,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2424
+   "seconds": 0.0904
   },
   {
    "problem": "projectile",
@@ -1356,7 +1356,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5601
+   "seconds": 0.2257
   },
   {
    "problem": "projectile",
@@ -1366,7 +1366,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0315
+   "seconds": 0.0124
   },
   {
    "problem": "projectile",
@@ -1376,7 +1376,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.000503 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2315
+   "seconds": 0.0878
   },
   {
    "problem": "projectile",
@@ -1386,7 +1386,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.1553
+   "seconds": 0.0607
   },
   {
    "problem": "projectile",
@@ -1396,7 +1396,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.000503 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.227
+   "seconds": 0.0875
   },
   {
    "problem": "projectile",
@@ -1406,7 +1406,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0652 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0493
+   "seconds": 0.0173
   },
   {
    "problem": "projectile",
@@ -1416,7 +1416,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2555
+   "seconds": 0.0945
   },
   {
    "problem": "projectile",
@@ -1426,7 +1426,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.7084
+   "seconds": 0.2119
   },
   {
    "problem": "projectile",
@@ -1436,7 +1436,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0662 and shrinks at about order 0.01",
    "predicted_to_flag": true,
-   "seconds": 0.0636
+   "seconds": 0.0146
   },
   {
    "problem": "projectile",
@@ -1446,7 +1446,247 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.0269
+   "seconds": 0.0054
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "vacuum/rk4",
+   "status": "PASS",
+   "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
+   "predicted_to_flag": true,
+   "seconds": 0.0832
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "vacuum/rk4",
+   "status": "EXACT",
+   "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
+   "predicted_to_flag": true,
+   "seconds": 0.0483
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "vacuum/rk4 (whole trajectory)",
+   "status": "PASS",
+   "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
+   "predicted_to_flag": true,
+   "seconds": 0.0826
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "invariant",
+   "check": "vacuum/rk4",
+   "status": "EXACT",
+   "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
+   "predicted_to_flag": false,
+   "seconds": 0.0066
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "vacuum/rk4",
+   "status": "EXACT",
+   "message": "reproduced to round-off (largest error 1.4e-14), as designed",
+   "predicted_to_flag": true,
+   "seconds": 0.0124
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "vacuum/euler",
+   "status": "PASS",
+   "message": "observed order 1.00 (expected 1)",
+   "predicted_to_flag": true,
+   "seconds": 0.0869
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "vacuum/euler",
+   "status": "PASS",
+   "message": "observed order 1.00 (expected 1)",
+   "predicted_to_flag": true,
+   "seconds": 0.1737
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "invariant",
+   "check": "vacuum/euler",
+   "status": "PASS",
+   "message": "observed order 1.00 (expected 1)",
+   "predicted_to_flag": false,
+   "seconds": 0.0061
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "vacuum/euler",
+   "status": "EXACT",
+   "message": "reproduced to round-off (largest error 5.7e-14), as designed",
+   "predicted_to_flag": true,
+   "seconds": 0.0118
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "linear/rk4",
+   "status": "PASS",
+   "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
+   "predicted_to_flag": true,
+   "seconds": 0.0847
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "linear/rk4",
+   "status": "PASS",
+   "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
+   "predicted_to_flag": true,
+   "seconds": 0.0534
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "linear/rk4 (whole trajectory)",
+   "status": "PASS",
+   "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
+   "predicted_to_flag": true,
+   "seconds": 0.0843
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "linear/rk4",
+   "status": "EXACT",
+   "message": "reproduced to round-off (largest error 1.4e-14), as designed",
+   "predicted_to_flag": true,
+   "seconds": 0.0135
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "linear/euler",
+   "status": "PASS",
+   "message": "observed order 1.00 (expected 1)",
+   "predicted_to_flag": true,
+   "seconds": 0.0914
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "linear/euler",
+   "status": "PASS",
+   "message": "observed order 1.00 (expected 1)",
+   "predicted_to_flag": true,
+   "seconds": 0.1996
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "linear/euler",
+   "status": "EXACT",
+   "message": "reproduced to round-off (largest error 5.7e-14), as designed",
+   "predicted_to_flag": true,
+   "seconds": 0.0128
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "quadratic/rk4",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.0471 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0866
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "quadratic/rk4",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.539 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0618
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "quadratic/rk4 (whole trajectory)",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.0474 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0936
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "quadratic/rk4",
+   "status": "FAIL",
+   "message": "expected an exact solution to round-off, but the error reaches 0.0172 and shrinks at about order -0.00",
+   "predicted_to_flag": true,
+   "seconds": 0.0156
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "mms",
+   "check": "quadratic/euler",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.0474 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0853
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "reference",
+   "check": "quadratic/euler",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.537 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.2178
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "patch",
+   "check": "quadratic/euler",
+   "status": "FAIL",
+   "message": "expected an exact solution to round-off, but the error reaches 0.0175 and shrinks at about order 0.01",
+   "predicted_to_flag": true,
+   "seconds": 0.0151
+  },
+  {
+   "problem": "projectile",
+   "bug": "quad_drag_componentwise",
+   "family": "limit",
+   "check": "vacuum/rk4 range",
+   "status": "PASS",
+   "message": "observed order 2.00 (expected 2)",
+   "predicted_to_flag": false,
+   "seconds": 0.0055
   },
   {
    "problem": "projectile",
@@ -1456,7 +1696,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.3276
+   "seconds": 0.083
   },
   {
    "problem": "projectile",
@@ -1466,7 +1706,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.1929
+   "seconds": 0.0486
   },
   {
    "problem": "projectile",
@@ -1476,7 +1716,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2703
+   "seconds": 0.085
   },
   {
    "problem": "projectile",
@@ -1486,7 +1726,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0243
+   "seconds": 0.0069
   },
   {
    "problem": "projectile",
@@ -1496,7 +1736,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0455
+   "seconds": 0.012
   },
   {
    "problem": "projectile",
@@ -1506,7 +1746,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.323
+   "seconds": 0.0802
   },
   {
    "problem": "projectile",
@@ -1516,7 +1756,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5278
+   "seconds": 0.1674
   },
   {
    "problem": "projectile",
@@ -1526,7 +1766,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0155
+   "seconds": 0.0105
   },
   {
    "problem": "projectile",
@@ -1536,7 +1776,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0253
+   "seconds": 0.0114
   },
   {
    "problem": "projectile",
@@ -1546,7 +1786,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2567
+   "seconds": 0.091
   },
   {
    "problem": "projectile",
@@ -1556,7 +1796,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": false,
-   "seconds": 0.1386
+   "seconds": 0.0562
   },
   {
    "problem": "projectile",
@@ -1566,7 +1806,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2507
+   "seconds": 0.0884
   },
   {
    "problem": "projectile",
@@ -1576,7 +1816,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0357
+   "seconds": 0.0134
   },
   {
    "problem": "projectile",
@@ -1586,7 +1826,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2927
+   "seconds": 0.0832
   },
   {
    "problem": "projectile",
@@ -1596,7 +1836,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5471
+   "seconds": 0.1992
   },
   {
    "problem": "projectile",
@@ -1606,7 +1846,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0485
+   "seconds": 0.0124
   },
   {
    "problem": "projectile",
@@ -1616,7 +1856,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2847
+   "seconds": 0.0941
   },
   {
    "problem": "projectile",
@@ -1626,7 +1866,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.176
+   "seconds": 0.0601
   },
   {
    "problem": "projectile",
@@ -1636,7 +1876,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2286
+   "seconds": 0.0894
   },
   {
    "problem": "projectile",
@@ -1646,7 +1886,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0445
+   "seconds": 0.0151
   },
   {
    "problem": "projectile",
@@ -1656,7 +1896,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2165
+   "seconds": 0.0856
   },
   {
    "problem": "projectile",
@@ -1666,7 +1906,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5661
+   "seconds": 0.2117
   },
   {
    "problem": "projectile",
@@ -1676,7 +1916,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0313
+   "seconds": 0.0148
   },
   {
    "problem": "projectile",
@@ -1686,7 +1926,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 2",
    "predicted_to_flag": true,
-   "seconds": 0.0229
+   "seconds": 0.0058
   },
   {
    "problem": "projectile",
@@ -1696,7 +1936,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2166
+   "seconds": 0.0901
   },
   {
    "problem": "projectile",
@@ -1706,7 +1946,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.1701
+   "seconds": 0.0468
   },
   {
    "problem": "projectile",
@@ -1716,7 +1956,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.3158
+   "seconds": 0.0837
   },
   {
    "problem": "projectile",
@@ -1726,7 +1966,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0257
+   "seconds": 0.0066
   },
   {
    "problem": "projectile",
@@ -1736,7 +1976,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0466
+   "seconds": 0.0119
   },
   {
    "problem": "projectile",
@@ -1746,7 +1986,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2384
+   "seconds": 0.0812
   },
   {
    "problem": "projectile",
@@ -1756,7 +1996,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.6218
+   "seconds": 0.1695
   },
   {
    "problem": "projectile",
@@ -1766,7 +2006,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0251
+   "seconds": 0.006
   },
   {
    "problem": "projectile",
@@ -1776,7 +2016,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0438
+   "seconds": 0.0125
   },
   {
    "problem": "projectile",
@@ -1786,7 +2026,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.3681
+   "seconds": 0.084
   },
   {
    "problem": "projectile",
@@ -1796,7 +2036,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": false,
-   "seconds": 0.1988
+   "seconds": 0.0579
   },
   {
    "problem": "projectile",
@@ -1806,7 +2046,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2922
+   "seconds": 0.0895
   },
   {
    "problem": "projectile",
@@ -1816,7 +2056,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0347
+   "seconds": 0.0169
   },
   {
    "problem": "projectile",
@@ -1826,7 +2066,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2482
+   "seconds": 0.0837
   },
   {
    "problem": "projectile",
@@ -1836,7 +2076,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5831
+   "seconds": 0.1942
   },
   {
    "problem": "projectile",
@@ -1846,7 +2086,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0369
+   "seconds": 0.0131
   },
   {
    "problem": "projectile",
@@ -1856,7 +2096,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2601
+   "seconds": 0.0862
   },
   {
    "problem": "projectile",
@@ -1866,7 +2106,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.1566
+   "seconds": 0.0597
   },
   {
    "problem": "projectile",
@@ -1876,7 +2116,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.272
+   "seconds": 0.0906
   },
   {
    "problem": "projectile",
@@ -1886,7 +2126,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0553
+   "seconds": 0.0156
   },
   {
    "problem": "projectile",
@@ -1896,7 +2136,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.3361
+   "seconds": 0.0872
   },
   {
    "problem": "projectile",
@@ -1906,7 +2146,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5974
+   "seconds": 0.2166
   },
   {
    "problem": "projectile",
@@ -1916,7 +2156,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 5.7e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.052
+   "seconds": 0.014
   },
   {
    "problem": "projectile",
@@ -1926,7 +2166,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 182 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0152
+   "seconds": 0.006
   },
   {
    "problem": "projectile",
@@ -1936,7 +2176,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2552
+   "seconds": 0.081
   },
   {
    "problem": "projectile",
@@ -1946,7 +2186,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.1325
+   "seconds": 0.0484
   },
   {
    "problem": "projectile",
@@ -1956,7 +2196,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.25
+   "seconds": 0.0848
   },
   {
    "problem": "projectile",
@@ -1966,7 +2206,7 @@
    "status": "EXACT",
    "message": "error below 1e-12 at every resolution; order not measurable (if the reference values were computed by the code under test, this shows nothing)",
    "predicted_to_flag": false,
-   "seconds": 0.0366
+   "seconds": 0.0072
   },
   {
    "problem": "projectile",
@@ -1976,7 +2216,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0391
+   "seconds": 0.0114
   },
   {
    "problem": "projectile",
@@ -1986,7 +2226,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2853
+   "seconds": 0.084
   },
   {
    "problem": "projectile",
@@ -1996,7 +2236,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.4894
+   "seconds": 0.1766
   },
   {
    "problem": "projectile",
@@ -2006,7 +2246,7 @@
    "status": "PASS",
    "message": "observed order 1.01 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.0153
+   "seconds": 0.0059
   },
   {
    "problem": "projectile",
@@ -2016,7 +2256,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.075 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0261
+   "seconds": 0.0116
   },
   {
    "problem": "projectile",
@@ -2026,7 +2266,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2478
+   "seconds": 0.0847
   },
   {
    "problem": "projectile",
@@ -2036,7 +2276,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); with two step sizes the line passes through both points, so nothing checks that the error follows a power law: add a third resolution",
    "predicted_to_flag": false,
-   "seconds": 0.166
+   "seconds": 0.0557
   },
   {
    "problem": "projectile",
@@ -2046,7 +2286,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2566
+   "seconds": 0.0843
   },
   {
    "problem": "projectile",
@@ -2056,7 +2296,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0438
+   "seconds": 0.0134
   },
   {
    "problem": "projectile",
@@ -2066,7 +2306,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.3146
+   "seconds": 0.0823
   },
   {
    "problem": "projectile",
@@ -2076,7 +2316,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5858
+   "seconds": 0.2258
   },
   {
    "problem": "projectile",
@@ -2086,7 +2326,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.075 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0307
+   "seconds": 0.0227
   },
   {
    "problem": "projectile",
@@ -2096,7 +2336,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2219
+   "seconds": 0.1496
   },
   {
    "problem": "projectile",
@@ -2106,7 +2346,7 @@
    "status": "PASS",
    "message": "observed order 4.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.1536
+   "seconds": 0.0892
   },
   {
    "problem": "projectile",
@@ -2116,7 +2356,7 @@
    "status": "PASS",
    "message": "observed order 4.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.2301
+   "seconds": 0.1518
   },
   {
    "problem": "projectile",
@@ -2126,7 +2366,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": true,
-   "seconds": 0.0407
+   "seconds": 0.0239
   },
   {
    "problem": "projectile",
@@ -2136,7 +2376,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2692
+   "seconds": 0.2248
   },
   {
    "problem": "projectile",
@@ -2146,7 +2386,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.5608
+   "seconds": 0.5704
   },
   {
    "problem": "projectile",
@@ -2156,7 +2396,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.075 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0157
+   "seconds": 0.0239
   },
   {
    "problem": "projectile",
@@ -2166,7 +2406,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.009
+   "seconds": 0.0092
   },
   {
    "problem": "projectile",
@@ -2176,7 +2416,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0252
+   "seconds": 0.0567
   },
   {
    "problem": "projectile",
@@ -2186,7 +2426,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.069
+   "seconds": 0.0504
   },
   {
    "problem": "projectile",
@@ -2196,7 +2436,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0264
+   "seconds": 0.0229
   },
   {
    "problem": "projectile",
@@ -2206,7 +2446,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0086
+   "seconds": 0.0017
   },
   {
    "problem": "projectile",
@@ -2216,7 +2456,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0091
+   "seconds": 0.003
   },
   {
    "problem": "projectile",
@@ -2226,7 +2466,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0352
+   "seconds": 0.0216
   },
   {
    "problem": "projectile",
@@ -2236,7 +2476,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0619
+   "seconds": 0.0477
   },
   {
    "problem": "projectile",
@@ -2246,7 +2486,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0344
+   "seconds": 0.0224
   },
   {
    "problem": "projectile",
@@ -2256,7 +2496,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.004
+   "seconds": 0.0035
   },
   {
    "problem": "projectile",
@@ -2266,7 +2506,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0384
+   "seconds": 0.0236
   },
   {
    "problem": "projectile",
@@ -2276,7 +2516,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1313
+   "seconds": 0.068
   },
   {
    "problem": "projectile",
@@ -2286,7 +2526,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0822
+   "seconds": 0.0291
   },
   {
    "problem": "projectile",
@@ -2296,7 +2536,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.4e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0165
+   "seconds": 0.0047
   },
   {
    "problem": "projectile",
@@ -2306,7 +2546,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 2",
    "predicted_to_flag": false,
-   "seconds": 0.0143
+   "seconds": 0.0015
   },
   {
    "problem": "projectile",
@@ -2316,7 +2556,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.03 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3549
+   "seconds": 0.0973
   },
   {
    "problem": "projectile",
@@ -2326,7 +2566,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.33 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.117
+   "seconds": 0.0858
   },
   {
    "problem": "projectile",
@@ -2336,7 +2576,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.03 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2784
+   "seconds": 0.0871
   },
   {
    "problem": "projectile",
@@ -2346,7 +2586,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0243
+   "seconds": 0.006
   },
   {
    "problem": "projectile",
@@ -2356,7 +2596,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.9 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.042
+   "seconds": 0.0111
   },
   {
    "problem": "projectile",
@@ -2366,7 +2606,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.01 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2387
+   "seconds": 0.0834
   },
   {
    "problem": "projectile",
@@ -2376,7 +2616,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.3 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1324
+   "seconds": 0.0581
   },
   {
    "problem": "projectile",
@@ -2386,7 +2626,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.01 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2337
+   "seconds": 0.085
   },
   {
    "problem": "projectile",
@@ -2396,7 +2636,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.901 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.053
+   "seconds": 0.0131
   },
   {
    "problem": "projectile",
@@ -2406,7 +2646,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.91 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2532
+   "seconds": 0.0908
   },
   {
    "problem": "projectile",
@@ -2416,7 +2656,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 3.42 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1818
+   "seconds": 0.0598
   },
   {
    "problem": "projectile",
@@ -2426,7 +2666,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.91 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2311
+   "seconds": 0.1011
   },
   {
    "problem": "projectile",
@@ -2436,7 +2676,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.902 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0434
+   "seconds": 0.0317
   },
   {
    "problem": "projectile",
@@ -2446,7 +2686,7 @@
    "status": "FAIL",
    "message": "observed order 1.01 is below the expected 2",
    "predicted_to_flag": false,
-   "seconds": 0.0166
+   "seconds": 0.0196
   },
   {
    "problem": "projectile",
@@ -2456,7 +2696,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2493
+   "seconds": 0.261
   },
   {
    "problem": "projectile",
@@ -2466,7 +2706,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1605
+   "seconds": 0.1689
   },
   {
    "problem": "projectile",
@@ -2476,7 +2716,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2435
+   "seconds": 0.158
   },
   {
    "problem": "projectile",
@@ -2486,7 +2726,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": false,
-   "seconds": 0.0167
+   "seconds": 0.0071
   },
   {
    "problem": "projectile",
@@ -2496,7 +2736,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0167 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0433
+   "seconds": 0.0126
   },
   {
    "problem": "projectile",
@@ -2506,7 +2746,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2569
+   "seconds": 0.0847
   },
   {
    "problem": "projectile",
@@ -2516,7 +2756,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1813
+   "seconds": 0.0542
   },
   {
    "problem": "projectile",
@@ -2526,7 +2766,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2514
+   "seconds": 0.0863
   },
   {
    "problem": "projectile",
@@ -2536,7 +2776,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0165 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0399
+   "seconds": 0.0136
   },
   {
    "problem": "projectile",
@@ -2546,7 +2786,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2453
+   "seconds": 0.0988
   },
   {
    "problem": "projectile",
@@ -2556,7 +2796,7 @@
    "status": "FAIL",
    "message": "observed order 1.01 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.178
+   "seconds": 0.0604
   },
   {
    "problem": "projectile",
@@ -2566,7 +2806,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.2684
+   "seconds": 0.0886
   },
   {
    "problem": "projectile",
@@ -2576,7 +2816,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0159 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0527
+   "seconds": 0.0148
   },
   {
    "problem": "projectile",
@@ -2586,7 +2826,7 @@
    "status": "FAIL",
    "message": "observed order 1.01 is below the expected 2",
    "predicted_to_flag": false,
-   "seconds": 0.0226
+   "seconds": 0.0056
   },
   {
    "problem": "pendulum",
@@ -2596,7 +2836,7 @@
    "status": "PASS",
    "message": "observed order 3.98 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.366
+   "seconds": 0.1308
   },
   {
    "problem": "pendulum",
@@ -2606,7 +2846,7 @@
    "status": "PASS",
    "message": "observed order 3.95 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.3503
+   "seconds": 0.1261
   },
   {
    "problem": "pendulum",
@@ -2616,7 +2856,7 @@
    "status": "PASS",
    "message": "observed order 4.05 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.5017
+   "seconds": 0.1321
   },
   {
    "problem": "pendulum",
@@ -2626,7 +2866,7 @@
    "status": "PASS",
    "message": "observed order 5.10 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.1001
+   "seconds": 0.034
   },
   {
    "problem": "pendulum",
@@ -2634,9 +2874,9 @@
    "family": "patch",
    "check": "rk4",
    "status": "EXACT",
-   "message": "reproduced to round-off (largest error 7.2e-15), as designed",
+   "message": "reproduced to round-off (largest error 8.1e-15), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.1322
+   "seconds": 0.0471
   },
   {
    "problem": "pendulum",
@@ -2646,7 +2886,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0005
+   "seconds": 0.0004
   },
   {
    "problem": "pendulum",
@@ -2656,7 +2896,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.02 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4066
+   "seconds": 0.1313
   },
   {
    "problem": "pendulum",
@@ -2666,7 +2906,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.247 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3121
+   "seconds": 0.1269
   },
   {
    "problem": "pendulum",
@@ -2676,7 +2916,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.02 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.414
+   "seconds": 0.1422
   },
   {
    "problem": "pendulum",
@@ -2686,7 +2926,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.00248 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0922
+   "seconds": 0.0305
   },
   {
    "problem": "pendulum",
@@ -2696,7 +2936,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0273 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1293
+   "seconds": 0.046
   },
   {
    "problem": "pendulum",
@@ -2716,7 +2956,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.46 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.395
+   "seconds": 0.1371
   },
   {
    "problem": "pendulum",
@@ -2726,7 +2966,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0603 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3195
+   "seconds": 0.1271
   },
   {
    "problem": "pendulum",
@@ -2736,7 +2976,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.46 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4085
+   "seconds": 0.1431
   },
   {
    "problem": "pendulum",
@@ -2746,7 +2986,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.00065 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0838
+   "seconds": 0.0304
   },
   {
    "problem": "pendulum",
@@ -2756,7 +2996,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.883 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1326
+   "seconds": 0.0456
   },
   {
    "problem": "pendulum",
@@ -2770,13 +3010,73 @@
   },
   {
    "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "mms",
+   "check": "rk4",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.582 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1341
+  },
+  {
+   "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "reference",
+   "check": "rk4",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 1.02 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1305
+  },
+  {
+   "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "mms",
+   "check": "rk4 (whole trajectory)",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.582 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1445
+  },
+  {
+   "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "invariant",
+   "check": "rk4",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.000492 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0364
+  },
+  {
+   "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "patch",
+   "check": "rk4",
+   "status": "FAIL",
+   "message": "expected an exact solution to round-off, but the error reaches 0.591 and shrinks at about order 0.00",
+   "predicted_to_flag": true,
+   "seconds": 0.0638
+  },
+  {
+   "problem": "pendulum",
+   "bug": "mass_matrix_coupling_length",
+   "family": "limit",
+   "check": "small-oscillation frequencies",
+   "status": "FAIL",
+   "message": "frequencies [np.float64(2.529392434351936), np.float64(7.672027111518533)] differ from [2.621396023017722, 6.0009996814048545] (relative error 0.28)",
+   "predicted_to_flag": true,
+   "seconds": 0.0003
+  },
+  {
+   "problem": "pendulum",
    "bug": "gravity_mass_missing",
    "family": "mms",
    "check": "rk4",
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.73 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4007
+   "seconds": 0.1408
   },
   {
    "problem": "pendulum",
@@ -2786,7 +3086,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.422 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3986
+   "seconds": 0.139
   },
   {
    "problem": "pendulum",
@@ -2796,7 +3096,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.73 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4808
+   "seconds": 0.1383
   },
   {
    "problem": "pendulum",
@@ -2806,7 +3106,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0203 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1587
+   "seconds": 0.031
   },
   {
    "problem": "pendulum",
@@ -2816,7 +3116,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 3.34 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1946
+   "seconds": 0.0464
   },
   {
    "problem": "pendulum",
@@ -2826,7 +3126,7 @@
    "status": "FAIL",
    "message": "frequencies [np.float64(2.1219488542025706), np.float64(5.525671664678316)] differ from [2.621396023017722, 6.0009996814048545] (relative error 0.19)",
    "predicted_to_flag": true,
-   "seconds": 0.0005
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -2836,7 +3136,7 @@
    "status": "FAIL",
    "message": "observed order 0.98 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3844
+   "seconds": 0.1314
   },
   {
    "problem": "pendulum",
@@ -2846,7 +3146,7 @@
    "status": "PASS",
    "message": "observed order 3.95 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.3664
+   "seconds": 0.1262
   },
   {
    "problem": "pendulum",
@@ -2856,7 +3156,7 @@
    "status": "FAIL",
    "message": "observed order 0.97 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.4034
+   "seconds": 0.1421
   },
   {
    "problem": "pendulum",
@@ -2866,7 +3166,7 @@
    "status": "PASS",
    "message": "observed order 5.10 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.1013
+   "seconds": 0.0317
   },
   {
    "problem": "pendulum",
@@ -2876,7 +3176,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0147 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.1524
+   "seconds": 0.0457
   },
   {
    "problem": "pendulum",
@@ -2886,7 +3186,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0045
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -2896,7 +3196,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0884 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3669
+   "seconds": 0.1341
   },
   {
    "problem": "pendulum",
@@ -2906,7 +3206,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0381 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2976
+   "seconds": 0.1318
   },
   {
    "problem": "pendulum",
@@ -2916,7 +3216,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0884 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4017
+   "seconds": 0.1355
   },
   {
    "problem": "pendulum",
@@ -2926,7 +3226,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.000296 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.09
+   "seconds": 0.0319
   },
   {
    "problem": "pendulum",
@@ -2936,7 +3236,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.165 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1187
+   "seconds": 0.0457
   },
   {
    "problem": "pendulum",
@@ -2946,7 +3246,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0004
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -2956,7 +3256,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0129 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3697
+   "seconds": 0.1378
   },
   {
    "problem": "pendulum",
@@ -2966,7 +3266,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.074 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3679
+   "seconds": 0.125
   },
   {
    "problem": "pendulum",
@@ -2976,7 +3276,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0129 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4039
+   "seconds": 0.1392
   },
   {
    "problem": "pendulum",
@@ -2986,7 +3286,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.000762 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1036
+   "seconds": 0.0377
   },
   {
    "problem": "pendulum",
@@ -2996,7 +3296,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.165 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1439
+   "seconds": 0.0504
   },
   {
    "problem": "pendulum",
@@ -3016,7 +3316,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.905 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4096
+   "seconds": 0.1417
   },
   {
    "problem": "pendulum",
@@ -3026,7 +3326,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.282 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3889
+   "seconds": 0.1404
   },
   {
    "problem": "pendulum",
@@ -3036,7 +3336,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.905 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6317
+   "seconds": 0.1437
   },
   {
    "problem": "pendulum",
@@ -3046,7 +3346,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.00248 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0817
+   "seconds": 0.0387
   },
   {
    "problem": "pendulum",
@@ -3056,7 +3356,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 1.62 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1553
+   "seconds": 0.0464
   },
   {
    "problem": "pendulum",
@@ -3066,7 +3366,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0004
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -3076,7 +3376,7 @@
    "status": "FAIL",
    "message": "observed order 1.01 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1317
+   "seconds": 0.0341
   },
   {
    "problem": "pendulum",
@@ -3086,7 +3386,7 @@
    "status": "FAIL",
    "message": "observed order 1.39 is below the expected 4",
    "predicted_to_flag": true,
-   "seconds": 0.2546
+   "seconds": 0.1067
   },
   {
    "problem": "pendulum",
@@ -3096,7 +3396,7 @@
    "status": "FAIL",
    "message": "observed order 1.01 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1162
+   "seconds": 0.0333
   },
   {
    "problem": "pendulum",
@@ -3106,7 +3406,7 @@
    "status": "FAIL",
    "message": "observed order 1.17 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0353
+   "seconds": 0.0078
   },
   {
    "problem": "pendulum",
@@ -3114,9 +3414,9 @@
    "family": "patch",
    "check": "rk4",
    "status": "EXACT",
-   "message": "reproduced to round-off (largest error 7e-15), as designed",
+   "message": "reproduced to round-off (largest error 7.4e-15), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0308
+   "seconds": 0.0118
   },
   {
    "problem": "pendulum",
@@ -3126,7 +3426,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0004
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -3136,7 +3436,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.49 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4296
+   "seconds": 0.1312
   },
   {
    "problem": "pendulum",
@@ -3146,7 +3446,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.1 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.345
+   "seconds": 0.1357
   },
   {
    "problem": "pendulum",
@@ -3156,7 +3456,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.49 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3865
+   "seconds": 0.1319
   },
   {
    "problem": "pendulum",
@@ -3166,7 +3466,7 @@
    "status": "FAIL",
    "message": "observed order 0.97 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0992
+   "seconds": 0.0306
   },
   {
    "problem": "pendulum",
@@ -3176,7 +3476,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.154 and shrinks at about order 0.01",
    "predicted_to_flag": true,
-   "seconds": 0.1257
+   "seconds": 0.0445
   },
   {
    "problem": "pendulum",
@@ -3186,7 +3486,7 @@
    "status": "PASS",
    "message": "frequencies match the closed form (relative error 5.8e-13)",
    "predicted_to_flag": false,
-   "seconds": 0.0004
+   "seconds": 0.0003
   },
   {
    "problem": "pendulum",
@@ -3196,7 +3496,7 @@
    "status": "FAIL",
    "message": "observed order 0.93 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3965
+   "seconds": 0.1684
   },
   {
    "problem": "pendulum",
@@ -3206,7 +3506,7 @@
    "status": "FAIL",
    "message": "observed order 1.06 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3394
+   "seconds": 0.2055
   },
   {
    "problem": "pendulum",
@@ -3216,7 +3516,7 @@
    "status": "FAIL",
    "message": "observed order 0.96 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3759
+   "seconds": 0.1313
   },
   {
    "problem": "pendulum",
@@ -3226,7 +3526,7 @@
    "status": "FAIL",
    "message": "observed order 0.95 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": false,
-   "seconds": 0.0882
+   "seconds": 0.0305
   },
   {
    "problem": "pendulum",
@@ -3236,7 +3536,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0258 and shrinks at about order 0.96",
    "predicted_to_flag": true,
-   "seconds": 0.1246
+   "seconds": 0.0447
   },
   {
    "problem": "pendulum",
@@ -3256,7 +3556,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 2 finest resolution(s) within a factor 100 of the noise floor (8.2e-13) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.582
+   "seconds": 0.225
   },
   {
    "problem": "kepler",
@@ -3266,7 +3566,7 @@
    "status": "PASS",
    "message": "observed order 4.04 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.4409
+   "seconds": 0.1436
   },
   {
    "problem": "kepler",
@@ -3276,7 +3576,7 @@
    "status": "PASS",
    "message": "observed order 4.00 (expected 4); 2 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.5652
+   "seconds": 0.2224
   },
   {
    "problem": "kepler",
@@ -3286,7 +3586,7 @@
    "status": "PASS",
    "message": "observed order 4.12 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.0588
+   "seconds": 0.0385
   },
   {
    "problem": "kepler",
@@ -3296,7 +3596,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.1e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.1366
+   "seconds": 0.0373
   },
   {
    "problem": "kepler",
@@ -3306,7 +3606,7 @@
    "status": "PASS",
    "message": "observed order 5.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.0629
+   "seconds": 0.0203
   },
   {
    "problem": "kepler",
@@ -3316,7 +3616,7 @@
    "status": "PASS",
    "message": "observed order 4.14 (expected 4)",
    "predicted_to_flag": false,
-   "seconds": 0.305
+   "seconds": 0.0978
   },
   {
    "problem": "kepler",
@@ -3326,7 +3626,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.073 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.582
+   "seconds": 0.1997
   },
   {
    "problem": "kepler",
@@ -3336,7 +3636,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.735 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4043
+   "seconds": 0.1481
   },
   {
    "problem": "kepler",
@@ -3346,7 +3646,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.073 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5871
+   "seconds": 0.2264
   },
   {
    "problem": "kepler",
@@ -3356,7 +3656,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.557 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.046
+   "seconds": 0.0232
   },
   {
    "problem": "kepler",
@@ -3366,7 +3666,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.165 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0921
+   "seconds": 0.0383
   },
   {
    "problem": "kepler",
@@ -3376,7 +3676,7 @@
    "status": "PASS",
    "message": "observed order 5.01 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.049
+   "seconds": 0.0242
   },
   {
    "problem": "kepler",
@@ -3386,7 +3686,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.78 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2686
+   "seconds": 0.0961
   },
   {
    "problem": "kepler",
@@ -3396,7 +3696,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.612 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5534
+   "seconds": 0.1995
   },
   {
    "problem": "kepler",
@@ -3406,7 +3706,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.6 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4869
+   "seconds": 0.14
   },
   {
    "problem": "kepler",
@@ -3416,7 +3716,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.612 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.7527
+   "seconds": 0.1993
   },
   {
    "problem": "kepler",
@@ -3426,7 +3726,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 8.19 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0545
+   "seconds": 0.0198
   },
   {
    "problem": "kepler",
@@ -3436,7 +3736,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.577 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0988
+   "seconds": 0.0433
   },
   {
    "problem": "kepler",
@@ -3446,7 +3746,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.605 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0422
+   "seconds": 0.0203
   },
   {
    "problem": "kepler",
@@ -3456,7 +3756,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 16.9 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2881
+   "seconds": 0.1004
   },
   {
    "problem": "kepler",
@@ -3466,7 +3766,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.00909 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5446
+   "seconds": 0.2036
   },
   {
    "problem": "kepler",
@@ -3476,7 +3776,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0322 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4577
+   "seconds": 0.1859
   },
   {
    "problem": "kepler",
@@ -3486,7 +3786,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.00909 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6108
+   "seconds": 0.1967
   },
   {
    "problem": "kepler",
@@ -3496,7 +3796,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.019 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.067
+   "seconds": 0.0199
   },
   {
    "problem": "kepler",
@@ -3506,7 +3806,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.00552 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.101
+   "seconds": 0.0363
   },
   {
    "problem": "kepler",
@@ -3516,7 +3816,7 @@
    "status": "PASS",
    "message": "observed order 5.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": true,
-   "seconds": 0.0546
+   "seconds": 0.0196
   },
   {
    "problem": "kepler",
@@ -3526,7 +3826,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.942 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3101
+   "seconds": 0.094
   },
   {
    "problem": "kepler",
@@ -3536,7 +3836,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.16e-06 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6402
+   "seconds": 0.2019
   },
   {
    "problem": "kepler",
@@ -3546,7 +3846,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.37e-05 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4292
+   "seconds": 0.1426
   },
   {
    "problem": "kepler",
@@ -3556,7 +3856,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.16e-06 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.6372
+   "seconds": 0.2016
   },
   {
    "problem": "kepler",
@@ -3566,7 +3866,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 6.88e-06 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": false,
-   "seconds": 0.0632
+   "seconds": 0.0197
   },
   {
    "problem": "kepler",
@@ -3576,7 +3876,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 4.99e-07 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.1036
+   "seconds": 0.0367
   },
   {
    "problem": "kepler",
@@ -3586,7 +3886,7 @@
    "status": "PASS",
    "message": "observed order 5.03 (expected 4); 1 finest resolution(s) within a factor 100 of the noise floor (1e-12) were left out of the fit as round-off",
    "predicted_to_flag": false,
-   "seconds": 0.059
+   "seconds": 0.0191
   },
   {
    "problem": "kepler",
@@ -3596,7 +3896,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.000331 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": false,
-   "seconds": 0.2905
+   "seconds": 0.0963
   },
   {
    "problem": "kepler",
@@ -3606,7 +3906,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1344
+   "seconds": 0.0517
   },
   {
    "problem": "kepler",
@@ -3616,7 +3916,7 @@
    "status": "FAIL",
    "message": "observed order 0.95 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3572
+   "seconds": 0.1279
   },
   {
    "problem": "kepler",
@@ -3626,7 +3926,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.1627
+   "seconds": 0.0515
   },
   {
    "problem": "kepler",
@@ -3636,7 +3936,7 @@
    "status": "FAIL",
    "message": "observed order 0.97 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0097
+   "seconds": 0.0049
   },
   {
    "problem": "kepler",
@@ -3646,7 +3946,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 1.1e-14), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0221
+   "seconds": 0.0089
   },
   {
    "problem": "kepler",
@@ -3656,7 +3956,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0096
+   "seconds": 0.0049
   },
   {
    "problem": "kepler",
@@ -3666,7 +3966,7 @@
    "status": "FAIL",
    "message": "observed order 0.49 is below the expected 4",
    "predicted_to_flag": false,
-   "seconds": 0.0817
+   "seconds": 0.0226
   },
   {
    "problem": "kepler",
@@ -3676,7 +3976,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.326 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5955
+   "seconds": 0.2013
   },
   {
    "problem": "kepler",
@@ -3686,7 +3986,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.418 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.4139
+   "seconds": 0.1455
   },
   {
    "problem": "kepler",
@@ -3696,7 +3996,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.326 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.602
+   "seconds": 0.2002
   },
   {
    "problem": "kepler",
@@ -3706,7 +4006,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.0603
+   "seconds": 0.0183
   },
   {
    "problem": "kepler",
@@ -3716,7 +4016,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.147 and shrinks at about order -0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0748
+   "seconds": 0.0355
   },
   {
    "problem": "kepler",
@@ -3726,7 +4026,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.057
+   "seconds": 0.0189
   },
   {
    "problem": "kepler",
@@ -3736,7 +4036,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 2.19 at the finest level); over the finest 5 resolutions the error grows as the step shrinks, roughly like h^-0.4: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": false,
-   "seconds": 0.2227
+   "seconds": 0.0895
   },
   {
    "problem": "kepler",
@@ -3746,7 +4046,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.5982
+   "seconds": 0.1939
   },
   {
    "problem": "kepler",
@@ -3756,7 +4056,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.3485
+   "seconds": 0.1539
   },
   {
    "problem": "kepler",
@@ -3766,7 +4066,7 @@
    "status": "FAIL",
    "message": "observed order 0.99 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": true,
-   "seconds": 0.7437
+   "seconds": 0.2034
   },
   {
    "problem": "kepler",
@@ -3776,7 +4076,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": false,
-   "seconds": 0.0458
+   "seconds": 0.0209
   },
   {
    "problem": "kepler",
@@ -3786,7 +4086,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.00337 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.1297
+   "seconds": 0.0417
   },
   {
    "problem": "kepler",
@@ -3796,7 +4096,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 4; order near 1 for a high-order method comes from a code bug or from the test setup: check that the grid matches the code's convention (endpoint included or not, x_j = j*L/n, L = n*dx) and that no boundary or initial value is only first order",
    "predicted_to_flag": false,
-   "seconds": 0.0426
+   "seconds": 0.0223
   },
   {
    "problem": "kepler",
@@ -3806,7 +4106,7 @@
    "status": "FAIL",
    "message": "observed order 0.62 is below the expected 4",
    "predicted_to_flag": false,
-   "seconds": 0.2822
+   "seconds": 0.0996
   },
   {
    "problem": "heat1d",
@@ -3816,7 +4116,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.7275
+   "seconds": 0.1875
   },
   {
    "problem": "heat1d",
@@ -3826,7 +4126,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.145
+   "seconds": 0.0871
   },
   {
    "problem": "heat1d",
@@ -3836,7 +4136,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.55
+   "seconds": 0.1681
   },
   {
    "problem": "heat1d",
@@ -3846,7 +4146,7 @@
    "status": "PASS",
    "message": "observed order 1.99 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.1122
+   "seconds": 0.0409
   },
   {
    "problem": "heat1d",
@@ -3856,7 +4156,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 2.8e-16), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0352
+   "seconds": 0.0126
   },
   {
    "problem": "heat1d",
@@ -3866,7 +4166,7 @@
    "status": "FAIL",
    "message": "observed order 0.91 is below the expected 2",
    "predicted_to_flag": true,
-   "seconds": 0.6406
+   "seconds": 0.1839
   },
   {
    "problem": "heat1d",
@@ -3876,7 +4176,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0117 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2345
+   "seconds": 0.0896
   },
   {
    "problem": "heat1d",
@@ -3886,7 +4186,7 @@
    "status": "FAIL",
    "message": "observed order 0.91 is below the expected 2",
    "predicted_to_flag": true,
-   "seconds": 0.5855
+   "seconds": 0.168
   },
   {
    "problem": "heat1d",
@@ -3896,7 +4196,7 @@
    "status": "FAIL",
    "message": "observed order 1.00 is below the expected 2",
    "predicted_to_flag": true,
-   "seconds": 0.1247
+   "seconds": 0.0437
   },
   {
    "problem": "heat1d",
@@ -3906,7 +4206,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0515 and shrinks at about order 0.34",
    "predicted_to_flag": true,
-   "seconds": 0.0319
+   "seconds": 0.013
   },
   {
    "problem": "heat1d",
@@ -3916,7 +4216,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.235 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.629
+   "seconds": 0.1835
   },
   {
    "problem": "heat1d",
@@ -3926,7 +4226,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0698 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2221
+   "seconds": 0.086
   },
   {
    "problem": "heat1d",
@@ -3936,7 +4236,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.272 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.5782
+   "seconds": 0.1715
   },
   {
    "problem": "heat1d",
@@ -3946,7 +4246,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.128 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.1119
+   "seconds": 0.0428
   },
   {
    "problem": "heat1d",
@@ -3956,7 +4256,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0789 and shrinks at about order 0.00",
    "predicted_to_flag": true,
-   "seconds": 0.0471
+   "seconds": 0.014
   },
   {
    "problem": "heat1d",
@@ -3966,7 +4266,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.6298
+   "seconds": 0.1913
   },
   {
    "problem": "heat1d",
@@ -3976,7 +4276,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2476
+   "seconds": 0.0889
   },
   {
    "problem": "heat1d",
@@ -3986,7 +4286,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.5849
+   "seconds": 0.1745
   },
   {
    "problem": "heat1d",
@@ -3996,7 +4296,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.1439
+   "seconds": 0.0447
   },
   {
    "problem": "heat1d",
@@ -4006,7 +4306,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.00212 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0401
+   "seconds": 0.0129
   },
   {
    "problem": "heat1d",
@@ -4014,9 +4314,9 @@
    "family": "mms",
    "check": "FTCS coupled dt ~ dx^2",
    "status": "FAIL",
-   "message": "error does not decrease with resolution (about 9.53e+260 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-279.4: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "message": "error does not decrease with resolution (about 4.31e+261 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-280.0: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.289
+   "seconds": 0.0775
   },
   {
    "problem": "heat1d",
@@ -4026,7 +4326,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2438
+   "seconds": 0.0869
   },
   {
    "problem": "heat1d",
@@ -4034,9 +4334,9 @@
    "family": "mms",
    "check": "FTCS space-only refinement",
    "status": "FAIL",
-   "message": "error does not decrease with resolution (about 2.16e+261 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-279.6: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "message": "error does not decrease with resolution (about 3.09e+261 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-279.6: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2419
+   "seconds": 0.072
   },
   {
    "problem": "heat1d",
@@ -4044,9 +4344,9 @@
    "family": "reference",
    "check": "FTCS eigenmode decay",
    "status": "FAIL",
-   "message": "error does not decrease with resolution (about 5.03e+261 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-280.7: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "message": "error does not decrease with resolution (about 2.16e+261 at the finest level); over the finest 4 resolutions the error grows as the step shrinks, roughly like h^-280.4: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.0695
+   "seconds": 0.0173
   },
   {
    "problem": "heat1d",
@@ -4056,7 +4356,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.349",
    "predicted_to_flag": true,
-   "seconds": 0.023
+   "seconds": 0.0096
   },
   {
    "problem": "heat1d",
@@ -4066,7 +4366,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.5803
+   "seconds": 0.1836
   },
   {
    "problem": "heat1d",
@@ -4076,7 +4376,7 @@
    "status": "PASS",
    "message": "observed order 1.00 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2355
+   "seconds": 0.0899
   },
   {
    "problem": "heat1d",
@@ -4086,7 +4386,7 @@
    "status": "PASS",
    "message": "observed order 2.00 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.5767
+   "seconds": 0.1751
   },
   {
    "problem": "heat1d",
@@ -4096,7 +4396,7 @@
    "status": "PASS",
    "message": "observed order 1.99 (expected 2)",
    "predicted_to_flag": false,
-   "seconds": 0.1578
+   "seconds": 0.0413
   },
   {
    "problem": "heat1d",
@@ -4106,7 +4406,57 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.00111 and shrinks at about order 1.00",
    "predicted_to_flag": true,
-   "seconds": 0.0468
+   "seconds": 0.0137
+  },
+  {
+   "problem": "heat1d",
+   "bug": "insulated_boundary",
+   "family": "mms",
+   "check": "FTCS coupled dt ~ dx^2",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 2.24 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1867
+  },
+  {
+   "problem": "heat1d",
+   "bug": "insulated_boundary",
+   "family": "mms",
+   "check": "FTCS time-only refinement",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.562 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0964
+  },
+  {
+   "problem": "heat1d",
+   "bug": "insulated_boundary",
+   "family": "mms",
+   "check": "FTCS space-only refinement",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 2.55 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1778
+  },
+  {
+   "problem": "heat1d",
+   "bug": "insulated_boundary",
+   "family": "reference",
+   "check": "FTCS eigenmode decay",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.616 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.042
+  },
+  {
+   "problem": "heat1d",
+   "bug": "insulated_boundary",
+   "family": "patch",
+   "check": "FTCS cubic in x, linear in t",
+   "status": "FAIL",
+   "message": "expected an exact solution to round-off, but the error reaches 0.646 and shrinks at about order -0.00",
+   "predicted_to_flag": true,
+   "seconds": 0.0131
   },
   {
    "problem": "sod",
@@ -4116,7 +4466,7 @@
    "status": "PASS",
    "message": "observed order 0.63 (expected 0.5)",
    "predicted_to_flag": false,
-   "seconds": 0.7806
+   "seconds": 0.2565
   },
   {
    "problem": "sod",
@@ -4126,7 +4476,7 @@
    "status": "PASS",
    "message": "observed order 0.98 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.4112
+   "seconds": 0.1294
   },
   {
    "problem": "sod",
@@ -4136,7 +4486,7 @@
    "status": "PASS",
    "message": "observed order 0.99 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.1996
+   "seconds": 0.0714
   },
   {
    "problem": "sod",
@@ -4146,7 +4496,7 @@
    "status": "PASS",
    "message": "after the pulse left through the open end, at most 0.00018 of it remained (limit 0.01) on 50 to 200 cells",
    "predicted_to_flag": false,
-   "seconds": 0.0621
+   "seconds": 0.0229
   },
   {
    "problem": "sod",
@@ -4156,7 +4506,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 4.4e-16), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0132
+   "seconds": 0.004
   },
   {
    "problem": "sod",
@@ -4166,7 +4516,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.0605 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 1.1998
+   "seconds": 0.343
   },
   {
    "problem": "sod",
@@ -4176,7 +4526,7 @@
    "status": "PASS",
    "message": "observed order 0.98 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.4422
+   "seconds": 0.1646
   },
   {
    "problem": "sod",
@@ -4186,7 +4536,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 0.425 at the finest level); the error is the same at every resolution, which points to something independent of the step (a jump in the model such as a potential cutoff crossing, a wrong constant, or a reference for a different problem) rather than to the integrator. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.3142
+   "seconds": 0.0943
   },
   {
    "problem": "sod",
@@ -4196,7 +4546,7 @@
    "status": "FAIL",
    "message": "0.165 of an outgoing acoustic pulse is still in the domain after it should have left through the open end (limit 0.01): the boundary reflects or the solution is unstable",
    "predicted_to_flag": true,
-   "seconds": 0.1261
+   "seconds": 0.0328
   },
   {
    "problem": "sod",
@@ -4206,7 +4556,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.03 and shrinks at about order -0.00",
    "predicted_to_flag": false,
-   "seconds": 0.0233
+   "seconds": 0.0058
   },
   {
    "problem": "sod",
@@ -4216,7 +4566,7 @@
    "status": "PASS",
    "message": "observed order 0.43 (expected 0.5)",
    "predicted_to_flag": false,
-   "seconds": 1.034
+   "seconds": 0.3536
   },
   {
    "problem": "sod",
@@ -4226,7 +4576,7 @@
    "status": "PASS",
    "message": "observed order 0.98 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.6097
+   "seconds": 0.1819
   },
   {
    "problem": "sod",
@@ -4236,7 +4586,7 @@
    "status": "PASS",
    "message": "observed order 0.99 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2967
+   "seconds": 0.0933
   },
   {
    "problem": "sod",
@@ -4246,7 +4596,7 @@
    "status": "PASS",
    "message": "after the pulse left through the open end, at most 0.00018 of it remained (limit 0.01) on 50 to 200 cells",
    "predicted_to_flag": false,
-   "seconds": 0.1014
+   "seconds": 0.0328
   },
   {
    "problem": "sod",
@@ -4256,7 +4606,57 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.0113 and shrinks at about order 0.80",
    "predicted_to_flag": true,
-   "seconds": 0.0239
+   "seconds": 0.0062
+  },
+  {
+   "problem": "sod",
+   "bug": "momentum_flux_missing_p",
+   "family": "reference",
+   "check": "Sod shock tube, density L1",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.15 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.1498
+  },
+  {
+   "problem": "sod",
+   "bug": "momentum_flux_missing_p",
+   "family": "reference",
+   "check": "smooth density wave, periodic",
+   "status": "PASS",
+   "message": "observed order 0.98 (expected 1)",
+   "predicted_to_flag": true,
+   "seconds": 0.1284
+  },
+  {
+   "problem": "sod",
+   "bug": "momentum_flux_missing_p",
+   "family": "reference",
+   "check": "acoustic wave about rest, periodic",
+   "status": "FAIL",
+   "message": "error does not decrease with resolution (about 0.989 at the finest level). If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
+   "predicted_to_flag": true,
+   "seconds": 0.0668
+  },
+  {
+   "problem": "sod",
+   "bug": "momentum_flux_missing_p",
+   "family": "reference",
+   "check": "acoustic pulse leaving through an open end",
+   "status": "FAIL",
+   "message": "7.39 of an outgoing acoustic pulse is still in the domain after it should have left through the open end (limit 0.01): the boundary reflects or the solution is unstable",
+   "predicted_to_flag": true,
+   "seconds": 0.0228
+  },
+  {
+   "problem": "sod",
+   "bug": "momentum_flux_missing_p",
+   "family": "invariant",
+   "check": "discrete conservation of mass, momentum, energy",
+   "status": "FAIL",
+   "message": "expected an exact solution to round-off, but the error reaches 0.045 and shrinks at about order -0.00",
+   "predicted_to_flag": true,
+   "seconds": 0.0027
   },
   {
    "problem": "sod",
@@ -4266,7 +4666,7 @@
    "status": "PASS",
    "message": "observed order 0.59 (expected 0.5)",
    "predicted_to_flag": true,
-   "seconds": 0.7984
+   "seconds": 0.2738
   },
   {
    "problem": "sod",
@@ -4276,7 +4676,7 @@
    "status": "PASS",
    "message": "observed order 0.99 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.3554
+   "seconds": 0.1288
   },
   {
    "problem": "sod",
@@ -4286,7 +4686,7 @@
    "status": "FAIL",
    "message": "error does not decrease with resolution (about 1.4e+05 at the finest level); over the finest 3 resolutions the error grows as the step shrinks, roughly like h^-11.9: round-off amplified by the step (single precision, or a difference quotient of noisy data) grows like h^-k for a k-th derivative, while a fixed defect such as a kink, a jump or a boundary value that does not converge gives about h^-1. If the reference is approximate, its error may be the plateau; compare successive resolutions instead (the difference between the runs with N and 2N steps)",
    "predicted_to_flag": true,
-   "seconds": 0.2054
+   "seconds": 0.0693
   },
   {
    "problem": "sod",
@@ -4296,7 +4696,7 @@
    "status": "FAIL",
    "message": "58.5 of an outgoing acoustic pulse is still in the domain after it should have left through the open end (limit 0.01): the boundary reflects or the solution is unstable",
    "predicted_to_flag": true,
-   "seconds": 0.0701
+   "seconds": 0.0221
   },
   {
    "problem": "sod",
@@ -4306,7 +4706,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 4.4e-16), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0219
+   "seconds": 0.0042
   },
   {
    "problem": "sod",
@@ -4316,7 +4716,7 @@
    "status": "PASS",
    "message": "observed order 0.63 (expected 0.5)",
    "predicted_to_flag": false,
-   "seconds": 0.8455
+   "seconds": 0.2588
   },
   {
    "problem": "sod",
@@ -4326,7 +4726,7 @@
    "status": "PASS",
    "message": "observed order 0.98 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.4433
+   "seconds": 0.1297
   },
   {
    "problem": "sod",
@@ -4336,7 +4736,7 @@
    "status": "PASS",
    "message": "observed order 1.05 (expected 1)",
    "predicted_to_flag": false,
-   "seconds": 0.2049
+   "seconds": 0.0655
   },
   {
    "problem": "sod",
@@ -4346,7 +4746,7 @@
    "status": "PASS",
    "message": "after the pulse left through the open end, at most 0.00013 of it remained (limit 0.01) on 50 to 200 cells",
    "predicted_to_flag": false,
-   "seconds": 0.0776
+   "seconds": 0.0228
   },
   {
    "problem": "sod",
@@ -4356,7 +4756,7 @@
    "status": "FAIL",
    "message": "expected an exact solution to round-off, but the error reaches 0.00208 and shrinks at about order 1.33",
    "predicted_to_flag": true,
-   "seconds": 0.0134
+   "seconds": 0.0044
   },
   {
    "problem": "sod",
@@ -4366,7 +4766,7 @@
    "status": "PASS",
    "message": "observed order 0.63 (expected 0.5)",
    "predicted_to_flag": true,
-   "seconds": 0.7858
+   "seconds": 0.2737
   },
   {
    "problem": "sod",
@@ -4376,7 +4776,7 @@
    "status": "PASS",
    "message": "observed order 0.98 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.3934
+   "seconds": 0.1334
   },
   {
    "problem": "sod",
@@ -4386,7 +4786,7 @@
    "status": "PASS",
    "message": "observed order 0.99 (expected 1)",
    "predicted_to_flag": true,
-   "seconds": 0.2209
+   "seconds": 0.0663
   },
   {
    "problem": "sod",
@@ -4396,7 +4796,7 @@
    "status": "FAIL",
    "message": "1 of an outgoing acoustic pulse is still in the domain after it should have left through the open end (limit 0.01): the boundary reflects or the solution is unstable",
    "predicted_to_flag": true,
-   "seconds": 0.0619
+   "seconds": 0.0266
   },
   {
    "problem": "sod",
@@ -4406,7 +4806,7 @@
    "status": "EXACT",
    "message": "reproduced to round-off (largest error 4.4e-16), as designed",
    "predicted_to_flag": false,
-   "seconds": 0.0126
+   "seconds": 0.0039
   }
  ]
 }

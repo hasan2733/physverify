@@ -1,9 +1,9 @@
 | Strategy | Bugs caught | Missed | False alarms on baselines | Runtime (s) |
 |---|---|---|---|---|
-| plain tests | 28 of 38 | 10 | 0 of 5 | 23.2 |
-| reference only | 29 of 38 | 9 | 0 of 5 | 40.0 |
-| convergence only | 28 of 38 | 10 | 0 of 5 | 53.7 |
-| full suite | 38 of 38 | 0 | 0 of 5 | 103.7 |
+| plain tests | 32 of 42 | 10 | 0 of 5 | 8.5 |
+| reference only | 33 of 42 | 9 | 0 of 5 | 16.1 |
+| convergence only | 31 of 42 | 11 | 0 of 5 | 20.0 |
+| full suite | 42 of 42 | 0 | 0 of 5 | 39.8 |
 
 | Problem | Bug | plain tests | reference only | convergence only | full suite |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | projectile | quad_drag_factor_half | caught | caught | caught | caught |
 | projectile | quad_drag_speed_from_vx | caught | caught | caught | caught |
 | projectile | quad_drag_abs_vx | **missed** | **missed** | caught | caught |
+| projectile | quad_drag_componentwise | caught | caught | caught | caught |
 | projectile | landing_no_interp | **missed** | **missed** | **missed** | caught |
 | projectile | angle_not_converted | caught | **missed** | **missed** | caught |
 | projectile | euler_extra_step | caught | **missed** | **missed** | caught |
@@ -20,6 +21,7 @@
 | projectile | rk4_full_step_stage2 | caught | caught | caught | caught |
 | pendulum | coupling_sign | caught | caught | caught | caught |
 | pendulum | mass_matrix_missing_cos | caught | caught | caught | caught |
+| pendulum | mass_matrix_coupling_length | caught | caught | caught | caught |
 | pendulum | gravity_mass_missing | caught | caught | caught | caught |
 | pendulum | rk4_stage4_time | **missed** | **missed** | caught | caught |
 | pendulum | swapped_lengths | caught | caught | caught | caught |
@@ -40,8 +42,10 @@
 | heat1d | extra_time_step | **missed** | **missed** | **missed** | caught |
 | heat1d | unstable_dt | caught | caught | caught | caught |
 | heat1d | source_time_shift | **missed** | **missed** | **missed** | caught |
+| heat1d | insulated_boundary | caught | caught | caught | caught |
 | sod | gamma_wrong | caught | caught | **missed** | caught |
 | sod | nonconservative_momentum | **missed** | **missed** | **missed** | caught |
+| sod | momentum_flux_missing_p | caught | caught | **missed** | caught |
 | sod | wave_speed_without_sound | **missed** | caught | **missed** | caught |
 | sod | last_step_not_clipped | **missed** | **missed** | **missed** | caught |
 | sod | reflective_boundary | **missed** | caught | **missed** | caught |

@@ -74,6 +74,15 @@ BUGS = {
         "shock speed. Observed: its order falls from 0.63 to 0.43, still inside the wide band a "
         "discontinuous solution needs, so only the conservation check flags it",
     ),
+    "momentum_flux_missing_p": BugInfo(
+        "the momentum flux is rho*u*u, missing its +p term",
+        families("reference", "invariant"),
+        "predicted before running: Sod's problem fails (no pressure gradient carries momentum, so the wave "
+        "structure is wrong); the acoustic wave and the pulse checks fail (sound is the perturbation pressure "
+        "gradient); conservation fails (the end faces must carry the boundary pressure). The smooth density wave "
+        "cannot see it: with uniform pressure the dropped term is the same constant at every face, so it cancels "
+        "in the flux differences",
+    ),
     "wave_speed_without_sound": BugInfo(
         "the Rusanov dissipation uses |u| instead of |u| + c",
         families("reference"),
@@ -209,7 +218,8 @@ def solve(n_cells, bugs, init, t_end, periodic=False):
             dt = CFL * dx / speed
             if t + dt > t_end and "last_step_not_clipped" not in bugs:
                 dt = t_end - t
-            F = np.array([mom, mom * u + p, (E + p) * u])
+            p_mom = 0.0 if "momentum_flux_missing_p" in bugs else p
+            F = np.array([mom, mom * u + p_mom, (E + p) * u])
             wave = np.abs(u) if "wave_speed_without_sound" in bugs else np.abs(u) + c
             a = np.maximum(wave[:-1], wave[1:])
             flux = 0.5 * (F[:, :-1] + F[:, 1:]) - 0.5 * a * (G[:, 1:] - G[:, :-1])

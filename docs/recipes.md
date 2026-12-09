@@ -119,6 +119,30 @@ Output:
 
 For a real-fluid model, start well inside a single phase and away from coexistence curves and the critical point. Ensure that both sides of each finite-difference stencil stay on the same smooth branch. Repeat at several temperatures, volumes and pressures appropriate to the model. Near a non-smooth point, step-size sensitivity can mean the check is inconclusive, not that the analytic derivative is wrong.
 
+## Check a blackbody spectrum with units
+
+Integrate the frequency form of Planck's law over frequency, then multiply by
+π sr to get the emitted flux per surface area. Check it against the
+Stefan–Boltzmann value σT⁴ rather than another numerical integration. This
+example uses [NIST's Planck-law conventions](https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote910-8.pdf#page=33)
+and the SI constants in `physverify.constants`. Install the optional units
+dependency with `pip install "physverify[units]"`.
+
+```python
+--8<-- "docs/examples/planck_flux.py"
+```
+
+Output:
+
+```text
+--8<-- "docs/examples/output/planck_flux.txt"
+```
+
+Substituting λ = c/ν in the wavelength spectrum does not make it a density per
+hertz. Either integrate that spectrum over increasing wavelength or multiply
+it by |dλ/dν| = c/ν² before integrating over frequency. Keeping the units
+lets `compare_quantities` catch this mistake before comparing the numbers.
+
 ## An inference code (fits, posteriors, error bars)
 
 An interval with a stated level should contain the truth that often. Simulate data from a known truth many times, ask the code for its interval each time, and count. Draw the truth from the prior the analysis assumes; for a frequentist interval a fixed truth works too. The second fit below assumes unit noise when the noise is 0.3, so its intervals are far too wide; the coverage is 100% instead of 68%.
@@ -150,6 +174,32 @@ Output:
 ```
 
 For 2D Ising samplers there are ready-made checks against Onsager's and Kaufman's exact results: [Ising checks](ising.md).
+
+## A hand-written gradient or adjoint
+
+Check a scalar derivative, or check a multi-dimensional analytic gradient or adjoint sensitivity along one or a few directions, against central finite differences with [`check_derivative`](reference/index.md#physverify.identities.check_derivative):
+
+```python
+--8<-- "docs/examples/check_derivative.py"
+```
+
+Output:
+
+```text
+--8<-- "docs/examples/output/check_derivative.txt"
+```
+
+`check_derivative` expects **scalar** points (passing a NumPy vector point raises `TypeError`). For vector-valued inputs, test the directional derivative along one or a few unit or random directions $d$ — checking $s \mapsto E(x_0 + s\,d)$ against $s \mapsto \nabla E(x_0 + s\,d) \cdot d$ at scalar offsets $s$:
+
+```python
+check_derivative(
+    lambda s: energy(x0 + s * d),
+    lambda s: float(np.dot(grad_energy(x0 + s * d), d)),
+    [0.0, 0.25, -0.5],
+)
+```
+
+Pick test points inside smooth regions of the domain, well away from pair cutoffs, switching functions, or piecewise kinks where the derivative jumps and finite differences straddle the corner. Leave the default `h=None` unless the function varies on a much smaller or larger scale than 1, in which case choose `h` small enough that truncation error stays below `rtol` without drowning in round-off (roughly $\varepsilon^{1/3}$ of the characteristic length scale for central differences). If changing `h` shifts the disagreement noticeably, either `h` is too large for the local curvature or the finite difference is crossing a kink or discontinuity; if the discrepancy stays constant across smaller step sizes, first check whether floating-point round-off limits the finite difference (as a heuristic, `check_derivative` reports `INCONCLUSIVE` when round-off appears to swamp the step, for example on `f(x) = 1e20 + x` at `x = 1` with the default step) before concluding the analytic gradient has a bug.
 
 ## A slow code
 
