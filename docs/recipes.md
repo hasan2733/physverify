@@ -99,6 +99,26 @@ Output:
 
 If the code has no source-term hook, see [A code with no source-term hook](#a-code-with-no-source-term-hook). Check the heat budget too (insulated walls must not leak): [Conserved quantities and budgets](checks/conservation.md).
 
+## Thermodynamic consistency of an equation of state
+
+Pressure, entropy and enthalpy can each look plausible while disagreeing with the derivatives they must satisfy. This example uses the molar ideal-gas law and constant heat capacity for a monatomic gas. The Helmholtz differential dA = -S dT - p dV and the Maxwell relation (∂S/∂V)_T = (∂p/∂T)_V are in Callen, *Thermodynamics and an Introduction to Thermostatistics*, chapter 7; the heat capacity C_V = 3R/2 is in [OpenStax on ideal-gas heat capacity](https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy). Integrating that model gives the Helmholtz expression below, up to the chosen reference constants.
+
+Keep functions independent in your own test: use your model's free energy as the finite-difference reference for pressure and entropy, not a free energy reconstructed from the implementations being checked. Volume is in litres per mole, pressure in kPa, and molar energy in J/mol (`1 kPa L = 1 J`).
+
+Check away from the reference state. At T = T0 the term ln(T/T0) is zero and at V = V0 the term ln(V/V0) is zero, so errors in them are invisible there: the last four lines show a pressure that ignores temperature and an entropy with the wrong sign on its volume term, each passing at the reference state and failing away from it.
+
+```python
+--8<-- "docs/examples/thermo_consistency.py"
+```
+
+Output:
+
+```text
+--8<-- "docs/examples/output/thermo_consistency.txt"
+```
+
+For a real-fluid model, start well inside a single phase and away from coexistence curves and the critical point. Ensure that both sides of each finite-difference stencil stay on the same smooth branch. Repeat at several temperatures, volumes and pressures appropriate to the model. Near a non-smooth point, step-size sensitivity can mean the check is inconclusive, not that the analytic derivative is wrong.
+
 ## Check a blackbody spectrum with units
 
 Integrate the frequency form of Planck's law over frequency, then multiply by
