@@ -45,7 +45,14 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install -e ".[dev]"
+      - name: Install test dependencies
+        shell: bash
+        run: |
+          if ! python -m pip install -e ".[dev]"; then
+            echo "Dependency installation failed. Retrying once without pip's cache."
+            sleep 10
+            python -m pip install --no-cache-dir -e ".[dev]"
+          fi
       # coverage run, not pytest-cov: settings and the floor are in pyproject.toml
       - run: python -m coverage run -m pytest -q
       - run: python -m coverage combine
