@@ -28,6 +28,7 @@
 | kepler | (none) | ok | ok | ok | ok | ok | baseline (all should pass) |
 | kepler | inverse_r_force | FLAGGED | FLAGGED | FLAGGED | FLAGGED | FLAGGED | invariant, limit, mms, patch, reference |
 | kepler | y_force_sign | FLAGGED | FLAGGED | FLAGGED | FLAGGED | FLAGGED | invariant, limit, mms, patch, reference |
+| kepler | swapped_force_components | FLAGGED | FLAGGED | FLAGGED | FLAGGED | FLAGGED | invariant, limit, mms, patch, reference |
 | kepler | gm_one_percent | FLAGGED | FLAGGED | FLAGGED | FLAGGED | FLAGGED | invariant, limit, mms, patch, reference |
 | kepler | softening_left_on | FLAGGED | FLAGGED | FLAGGED | FLAGGED | FLAGGED | mms, patch, reference |
 | kepler | euler_instead_of_rk4 | FLAGGED | FLAGGED | FLAGGED | FLAGGED | no | invariant, mms, reference |
@@ -48,8 +49,8 @@
 | sod | last_step_not_clipped | n/a | no | FLAGGED | n/a | n/a | invariant |
 | sod | reflective_boundary | n/a | FLAGGED | no | n/a | n/a | reference |
 
-Bugs seeded: 42. Flagged by at least one check: 42. Missed by all: 0.
-Of the 42 flagged: 42 by at least one FAIL, 0 only by INCONCLUSIVE or ERROR.
+Bugs seeded: 43. Flagged by at least one check: 43. Missed by all: 0.
+Of the 43 flagged: 43 by at least one FAIL, 0 only by INCONCLUSIVE or ERROR.
 Bug-free baselines with a false alarm: 0 of 5.
-Bugs flagged per family: mms 31, reference 33, invariant 25, limit 15, patch 31.
+Bugs flagged per family: mms 32, reference 34, invariant 26, limit 16, patch 32.
 Bugs flagged by that family alone: mms 0, reference 2, invariant 2, limit 2, patch 3.

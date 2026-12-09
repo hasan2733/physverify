@@ -1,9 +1,9 @@
 | Strategy | Bugs caught | Missed | False alarms on baselines | Runtime (s) |
 |---|---|---|---|---|
-| plain tests | 32 of 42 | 10 | 0 of 5 | 8.5 |
-| reference only | 33 of 42 | 9 | 0 of 5 | 16.1 |
-| convergence only | 31 of 42 | 11 | 0 of 5 | 20.0 |
-| full suite | 42 of 42 | 0 | 0 of 5 | 39.8 |
+| plain tests | 33 of 43 | 10 | 0 of 5 | 3.8 |
+| reference only | 34 of 43 | 9 | 0 of 5 | 7.0 |
+| convergence only | 32 of 43 | 11 | 0 of 5 | 7.9 |
+| full suite | 43 of 43 | 0 | 0 of 5 | 16.5 |
 
 | Problem | Bug | plain tests | reference only | convergence only | full suite |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | pendulum | rk4_full_step_stage2 | caught | caught | caught | caught |
 | kepler | inverse_r_force | caught | caught | caught | caught |
 | kepler | y_force_sign | caught | caught | caught | caught |
+| kepler | swapped_force_components | caught | caught | caught | caught |
 | kepler | gm_one_percent | caught | caught | caught | caught |
 | kepler | softening_left_on | **missed** | caught | caught | caught |
 | kepler | euler_instead_of_rk4 | caught | caught | caught | caught |

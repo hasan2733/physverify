@@ -243,7 +243,7 @@ Predictions and symptoms were written from reasoning before the checks were run.
 - Flagged by: invariant, limit, mms, patch, reference
 - Outcome of its 7 checks: 6 FAIL, 1 PASS
 - Where it is switched on:
-    - [benchmark/pvbench/problems/kepler.py:71](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L71): `magnitude = gm_used / r if "inverse_r_force" in bugs else gm_used / (r * r)`
+    - [benchmark/pvbench/problems/kepler.py:78](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L78): `magnitude = gm_used / r if "inverse_r_force" in bugs else gm_used / (r * r)`
 
 ## kepler / y_force_sign
 
@@ -253,7 +253,18 @@ Predictions and symptoms were written from reasoning before the checks were run.
 - Flagged by: invariant, limit, mms, patch, reference
 - Outcome of its 7 checks: 7 FAIL
 - Where it is switched on:
-    - [benchmark/pvbench/problems/kepler.py:73](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L73): `ay = magnitude * uy if "y_force_sign" in bugs else -magnitude * uy`
+    - [benchmark/pvbench/problems/kepler.py:80](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L80): `ay = magnitude * uy if "y_force_sign" in bugs else -magnitude * uy`
+
+## kepler / swapped_force_components
+
+- Change: the force components are swapped: acceleration points along (y, x) instead of (x, y)
+- Expected symptom: the force is the true force mirrored across y = x, so it points along the radius only on the diagonals; energy and angular momentum drift, and every check that evaluates the force sees it
+- Predicted to be flagged by: invariant, limit, mms, patch, reference
+- Flagged by: invariant, limit, mms, patch, reference
+- Outcome of its 7 checks: 7 FAIL
+- Where it is switched on:
+    - [benchmark/pvbench/problems/kepler.py:81](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L81): `ax = -magnitude * uy if "swapped_force_components" in bugs else -magnitude * ux`
+    - [benchmark/pvbench/problems/kepler.py:82](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L82): `if "swapped_force_components" in bugs:`
 
 ## kepler / gm_one_percent
 
@@ -263,7 +274,7 @@ Predictions and symptoms were written from reasoning before the checks were run.
 - Flagged by: invariant, limit, mms, patch, reference
 - Outcome of its 7 checks: 6 FAIL, 1 PASS
 - Where it is switched on:
-    - [benchmark/pvbench/problems/kepler.py:65](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L65): `gm_used = gm * 1.01 if "gm_one_percent" in bugs else gm`
+    - [benchmark/pvbench/problems/kepler.py:72](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L72): `gm_used = gm * 1.01 if "gm_one_percent" in bugs else gm`
 
 ## kepler / softening_left_on
 
@@ -273,7 +284,7 @@ Predictions and symptoms were written from reasoning before the checks were run.
 - Flagged by: invariant, limit, mms, patch, reference
 - Outcome of its 7 checks: 6 FAIL, 1 PASS
 - Where it is switched on:
-    - [benchmark/pvbench/problems/kepler.py:66](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L66): `eps2 = SOFTENING**2 if "softening_left_on" in bugs else 0.0`
+    - [benchmark/pvbench/problems/kepler.py:73](https://github.com/rcgiri-physics/physverify/blob/main/benchmark/pvbench/problems/kepler.py#L73): `eps2 = SOFTENING**2 if "softening_left_on" in bugs else 0.0`
 
 ## kepler / euler_instead_of_rk4
 

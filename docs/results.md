@@ -2,17 +2,17 @@
 
 ## Seeded bugs
 
-To test physverify itself, 42 bugs were added one at a time to five small solvers (projectile, double pendulum, planet orbit, heat equation, shock tube):
+To test physverify itself, 43 bugs were added one at a time to five small solvers (projectile, double pendulum, planet orbit, heat equation, shock tube):
 
-- **42 of 42** bugs were caught (two of them only after checks were added for those two); plain "compare with one answer" tests caught 32.
+- **43 of 43** bugs were caught (two of them only after checks were added for those two); plain "compare with one answer" tests caught 33.
 - **No false alarms** on the bug-free versions.
 - For the Monte Carlo checks, all 21 seeded bugs were caught, with no false alarms.
 
-37 of the bugs and all the checks were written by the same person (five bugs came from outside contributors), so these numbers mostly show the tool works as designed. They are not a promise about bugs in other people's code. The details follow; `python scripts/reproduce_all.py` regenerates every table.
+37 of the bugs and all the checks were written by the same person (six bugs came from outside contributors), so these numbers mostly show the tool works as designed. They are not a promise about bugs in other people's code. The details follow; `python scripts/reproduce_all.py` regenerates every table.
 
 ### The benchmark in detail
 
-42 bugs are injected one at a time into five small solvers: a projectile with drag, a double pendulum, the Kepler problem, the 1D heat equation and Sod's shock tube (1D Euler equations). Every check is run on each bug. The results are in four files:
+43 bugs are injected one at a time into five small solvers: a projectile with drag, a double pendulum, the Kepler problem, the 1D heat equation and Sod's shock tube (1D Euler equations). Every check is run on each bug. The results are in four files:
 
 - [results/detection_matrix.md](../results/detection_matrix.md): the full table.
 - [results/bug_catalogue.md](../results/bug_catalogue.md): for each bug, the change, the expected symptom, the predicted checks and the observed checks.
@@ -21,11 +21,11 @@ To test physverify itself, 42 bugs were added one at a time to five small solver
 
 | | Count |
 |---|---|
-| Bugs seeded | 42 |
-| Flagged by at least one check | 42 |
+| Bugs seeded | 43 |
+| Flagged by at least one check | 43 |
 | Missed by every check | 0 (the last two, in the Sod solver, were closed by checks added for them; see below) |
 | False alarms on the 5 bug-free baselines | 0 |
-| Flagged by `mms` / `reference` / `invariant` / `limit` / `patch` | 31 / 33 / 25 / 15 / 31 |
+| Flagged by `mms` / `reference` / `invariant` / `limit` / `patch` | 32 / 34 / 26 / 16 / 32 |
 | Flagged by one family alone | `reference` 2, `invariant` 2, `limit` 2, `patch` 3, all others 0 |
 
 **Reproducing it.** The checks are deterministic. `tests/test_seeded_bugs.py` reruns every check and requires that `detection_matrix.md` and `bug_catalogue.md` match the committed files exactly. Two commands regenerate the tables:
@@ -35,20 +35,20 @@ PYTHONPATH=src:benchmark python -m pvbench.matrix results/detection_matrix.md
 PYTHONPATH=src:benchmark python -m pvbench.compare results/comparison.md
 ```
 
-**Against ordinary tests.** [results/comparison.md](../results/comparison.md) runs the same 42 bugs through four strategies. "Plain tests" means one run per case, compared with a reference or a known value within a tolerance: 0.1% for the ODE problems, 1% for the heat solver, and 5% in L1 for Sod.
+**Against ordinary tests.** [results/comparison.md](../results/comparison.md) runs the same 43 bugs through four strategies. "Plain tests" means one run per case, compared with a reference or a known value within a tolerance: 0.1% for the ODE problems, 1% for the heat solver, and 5% in L1 for Sod.
 
 | Strategy | Bugs caught | False alarms | Runtime on the author's laptop |
 |---|---|---|---|
-| plain tests | 32 of 42 | 0 of 5 | 26 s |
-| `reference` only | 33 of 42 | 0 of 5 | 42 s |
-| `mms` only | 31 of 42 | 0 of 5 | 23 s |
-| all five families | 42 of 42 | 0 of 5 | 76 s |
+| plain tests | 33 of 43 | 0 of 5 | 26 s |
+| `reference` only | 34 of 43 | 0 of 5 | 42 s |
+| `mms` only | 32 of 43 | 0 of 5 | 23 s |
+| all five families | 43 of 43 | 0 of 5 | 76 s |
 
 The plain tests missed ten bugs. Most only show on forced or backward-moving runs, are small (a 0.1% range error, gravitational softening), or keep the scheme's order. A tighter tolerance would catch more of them. The difficulty is choosing it: the order studies need no tolerance on the error itself, only on the order.
 
 How to read this:
 
-- **Same author.** 37 of the bugs and all the checks were written by the same person (the author); five bugs came from outside contributors. The predicted detections and symptoms come from reasoning, not from tuning. This measures these 42 bugs. It is not an estimate of how many real-world bugs would be caught.
+- **Same author.** 37 of the bugs and all the checks were written by the same person (the author); six bugs came from outside contributors. The predicted detections and symptoms come from reasoning, not from tuning. This measures these 43 bugs. It is not an estimate of how many real-world bugs would be caught.
 - **`mms` and `reference` overlap heavily.** `mms` sees two bugs that `reference` does not:
   - `quad_drag_abs_vx` is wrong only when the projectile moves backwards, and a single forward trajectory never reaches it.
   - `rk4_stage4_time` is visible only when the right-hand side depends on time, and the free pendulum does not.

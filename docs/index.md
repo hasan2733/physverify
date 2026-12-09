@@ -57,7 +57,7 @@ Each check reports **PASS**, **FAIL**, **EXACT** (reproduced to round-off), **IN
 
 ![Of 119 claims checked on repositories tested clean: 40 changed a result, 51 were real but minor, 10 were wrong, 18 stayed open](images/claim-outcomes.svg)
 
-- **Seeded bugs:** of 42 bugs added one at a time to five small solvers, it caught all 42 (two of them only after checks were added for those two), with no false alarms on the bug-free versions. 37 of the bugs and all the checks were written by the same person (five bugs came from outside contributors), so this mostly shows the tool works as designed; it is not a promise about other code.
+- **Seeded bugs:** of 43 bugs added one at a time to five small solvers, it caught all 43 (two of them only after checks were added for those two), with no false alarms on the bug-free versions. 37 of the bugs and all the checks were written by the same person (six bugs came from outside contributors), so this mostly shows the tool works as designed; it is not a promise about other code.
 - **Public repositories:** it was tried on more than 500 public physics repositories in a locked-down container and found confirmed bugs in some of them; see [Results on real code](results.md).
 
 ## Where to go next
