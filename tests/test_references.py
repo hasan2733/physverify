@@ -949,3 +949,10 @@ def test_kdv_single_soliton_rejects_invalid_parameters(c, x0):
 
 def test_kdv_single_soliton_is_listed():
     assert "kdv_single_soliton" in R.REFERENCES
+
+
+def test_kdv_single_soliton_wide_grid_does_not_overflow():
+    x = np.linspace(-200.0, 200.0, 801)
+    with np.errstate(over="raise"):
+        values = R.kdv_single_soliton(x, 0.0, 16.0)
+    assert np.all(np.isfinite(values))

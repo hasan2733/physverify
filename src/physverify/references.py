@@ -267,7 +267,10 @@ def kdv_single_soliton(x, t, c: float, x0: float = 0.0):
     z = (math.sqrt(c) / 2.0) * (
         np.asarray(x, dtype=float) - c * np.asarray(t, dtype=float) - x0
     )
-    return (c / 2.0) / np.cosh(z) ** 2
+    # sech(z) from exp(-|z|): cosh(z)**2 overflows for |z| > 355, far from the crest
+    e = np.exp(-np.abs(z))
+    sech = 2.0 * e / (1.0 + e * e)
+    return (c / 2.0) * sech * sech
 
 
 # --- wave equation -----------------------------------------------------------------------------------
